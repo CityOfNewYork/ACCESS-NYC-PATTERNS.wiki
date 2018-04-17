@@ -1,6 +1,6 @@
 ### 3/4/18 - NYC School of Data Presentation
 
-Talk about the development of the ACCESS NYC Design System and ACCESS NYC PEU experience at the NYC School of Data: https//youtu.be/bfPOgJex5T4?t=6h48m42s
+Talk about the development of the ACCESS NYC Design System and ACCESS NYC PEU experience at the NYC School of Data: [https://youtu.be/bfPOgJex5T4?t=6h48m42s](https://youtu.be/bfPOgJex5T4?t=6h48m42s)
 
 ### 1/9/18 - Overview of the ACCESS NYC PATTERNS static site application and the organization of the stylesheets
 
