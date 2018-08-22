@@ -56,16 +56,6 @@ We will then take these names and apply them in the code and use them to documen
 
 How to; there is a board with several components isolated and post-its with current names next to them. Write in a suggested name for the component or vote for another name you like.
 
-If you can’t make it the board will be pinned up in the design room or hallway.  ACCESS NYC and Growing Up NYC utilize modern front-end build systems and naming conventions to manage their front-end components. There are ways we can improve them to make them easier to manage, more scalable, portable, and sharable within our team and across products.
-
-The long goal is to create common libraries and a process that we can use to share as a team to continue to improve the products we develop or help deliver.
-
-The first step we’ve decided to take is to perform a small audit of ACCESS NYC patterns, organize them with a modern convention (SUIT CSS, a reliable and testable styling methodology for component-based UI development), and pick names for components that make sense to our team so that we start to develop a common language for components. The hope is that developing a common language will enable us to focus on the users we are serve.
-
-We will then take these names and apply them in the code and use them to document the components in a static pattern site for ACCESS NYC (modeled after the tooling used to create the NYCO Patterns [Github](https://github.com/CityOfNewYork/nyco-patterns), [Public Site](https://cityofnewyork.github.io/nyco-patterns/)).
-
-How to; there is a board with several components isolated and post-its with current names next to them. Write in a suggested name for the component or vote for another name you like.
-
 If you can’t make it the board will be pinned up in the design room or hallway.
 
 #### Notes
