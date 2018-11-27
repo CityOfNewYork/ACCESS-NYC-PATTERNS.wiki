@@ -1,3 +1,5 @@
+Development has moved into the engineering and implementation phase. This can be followed on the [releases page](https://github.com/CityOfNewYork/ACCESS-NYC-PATTERNS/).
+
 ### 3/4/18 - NYC School of Data Presentation
 
 Talk about the development of the ACCESS NYC Design System and ACCESS NYC PEU experience at the NYC School of Data: [https://youtu.be/bfPOgJex5T4?t=6h48m42s](https://youtu.be/bfPOgJex5T4?t=6h48m42s)
